@@ -61,6 +61,13 @@ Building the greenhouse: filling the soil, cutting and drilling the wooden frame
 | <img src="docs/workstations.jpg" width="240"> | <img src="docs/ieee_ic_sit_2023_badges.jpg" width="240"> |
 | Working on the project data | Badges with the greenhouse in the background |
 
+## 🤝 Data collection
+
+| Meeting at the research institute |
+|:---:|
+| <img src="docs/research_institute_meeting.jpg" width="260"> |
+| Meeting with Prof. Dr. Osama Mohamed Seif El-Din, Horticulture Research Institute, where crop data for the project was collected. |
+
 ## 🗂️ Data
 
 Crop pictures for the dataset were collected through visits to agriculture faculties and the Agricultural Research Center in Egypt.
