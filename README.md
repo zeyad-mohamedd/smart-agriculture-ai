@@ -4,11 +4,9 @@ An AI and mobile app system for smart farming. A camera watches the crop, a mode
 
 🏆 **3rd place** at the International Competition on Smart Innovation Technologies (IC-SIT'2023), organized by the IEEE Egypt AP-S / MTT-S Joint Chapter.
 
-![Ceremony](docs/ieee_ic_sit_2023_ceremony.jpg)
+## 🎥 Pitch video
 
-IC-SIT 2023 competition badges for the project, with the prototype greenhouse in the background:
-
-<img src="docs/ieee_ic_sit_2023_badges.jpg" width="320">
+[▶️ Watch the pitch video](docs/pitch_video.mp4) (2 minutes). It explains the problem, the greenhouse, the sensors and the app.
 
 ## 🎯 Problem
 
@@ -31,20 +29,35 @@ IC-SIT 2023 competition badges for the project, with the prototype greenhouse in
 | Disease classification | Soil tracker |
 |:---:|:---:|
 | <img src="docs/app_disease_classification.jpg" width="260"> | <img src="docs/app_tracker.jpg" width="260"> |
+| Detected disease result | Soil readings and water advice |
 
-## 🏡 Prototype
+## 🏡 Greenhouse prototype
 
 A greenhouse on a rooftop, with the camera and sensor module mounted inside.
 
-| | |
+| Front view | Angled view |
 |:---:|:---:|
-| <img src="docs/greenhouse_front.jpg" width="320"> | <img src="docs/greenhouse_angle.jpg" width="320"> |
+| <img src="docs/greenhouse_front.jpg" width="300"> | <img src="docs/greenhouse_angle.jpg" width="300"> |
 
-| Inside the greenhouse | The greenhouse |
+| Inside the greenhouse | Around the greenhouse |
 |:---:|:---:|
 | <img src="docs/greenhouse_sensor.gif" width="240"> | <img src="docs/rooftop_greenhouse.gif" width="240"> |
+| Camera and sensor module | Short footage of the prototype |
 
-The clips are short excerpts of footage of the prototype.
+## 🛠️ Behind the scenes
+
+Building the greenhouse: filling the soil, cutting and drilling the wooden frame, painting the frame and planting.
+
+| Filling the soil | Drilling the frame | Painting the frame | Planting |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/soil_filling.gif" width="180"> | <img src="docs/wood_frame_drilling.gif" width="180"> | <img src="docs/frame_painting.gif" width="180"> | <img src="docs/planting.gif" width="180"> |
+
+## 🏆 Competition
+
+| Award ceremony | Competition badges |
+|:---:|:---:|
+| <img src="docs/ieee_ic_sit_2023_ceremony.jpg" width="300"> | <img src="docs/ieee_ic_sit_2023_badges.jpg" width="240"> |
+| 3rd place, IC-SIT'2023 | Badges with the greenhouse in the background |
 
 ## 🗂️ Data
 
@@ -54,9 +67,9 @@ Crop pictures for the dataset were collected through visits to agriculture facul
 
 Optimize water use in irrigation, a growing concern because of the Nile water situation around the GERD dam.
 
-## 🛠️ Status
+## 📌 Status
 
-This repository currently holds the project overview, the app screens and the prototype media. The source code will be added.
+This repository currently holds the project overview, the app screens, the video and the prototype media. The source code will be added.
 
 ## 📚 Source of the details
 
