@@ -6,6 +6,10 @@ An AI and mobile app system for smart farming. A camera watches the crop, a mode
 
 ![Ceremony](docs/ieee_ic_sit_2023_ceremony.jpg)
 
+IC-SIT 2023 competition badges for the project, with the prototype bed in the background:
+
+<img src="docs/ieee_ic_sit_2023_badges.jpg" width="320">
+
 ## 🎯 Problem
 
 - Crop losses from plant diseases and wireworms that traditional control methods do not catch early.
