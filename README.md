@@ -35,9 +35,9 @@ An AI and mobile app system for smart farming. A camera watches the crop, a mode
 
 A greenhouse on a rooftop, with the camera and sensor module mounted inside.
 
-| Front view | Angled view |
+| View 1 | View 2 |
 |:---:|:---:|
-| <img src="docs/greenhouse_front.jpg" width="300"> | <img src="docs/greenhouse_angle.jpg" width="300"> |
+| <img src="docs/greenhouse_view_1.jpg" width="300"> | <img src="docs/greenhouse_view_2.jpg" width="300"> |
 
 | Inside the greenhouse | Around the greenhouse |
 |:---:|:---:|
