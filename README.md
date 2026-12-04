@@ -6,7 +6,7 @@ An AI and mobile app system for smart farming. A camera watches the crop, a mode
 
 ![Ceremony](docs/ieee_ic_sit_2023_ceremony.jpg)
 
-IC-SIT 2023 competition badges for the project, with the prototype bed in the background:
+IC-SIT 2023 competition badges for the project, with the prototype greenhouse in the background:
 
 <img src="docs/ieee_ic_sit_2023_badges.jpg" width="320">
 
@@ -34,15 +34,15 @@ IC-SIT 2023 competition badges for the project, with the prototype bed in the ba
 
 ## 🏡 Prototype
 
-A raised soil bed under a plastic tunnel on a rooftop, with the camera and sensor module mounted inside.
+A greenhouse on a rooftop, with the camera and sensor module mounted inside.
 
 | | |
 |:---:|:---:|
-| <img src="docs/bed_front.jpg" width="320"> | <img src="docs/bed_angle.jpg" width="320"> |
+| <img src="docs/greenhouse_front.jpg" width="320"> | <img src="docs/greenhouse_angle.jpg" width="320"> |
 
-| Inside the tunnel | The bed |
+| Inside the greenhouse | The greenhouse |
 |:---:|:---:|
-| <img src="docs/tunnel_sensor.gif" width="240"> | <img src="docs/rooftop_bed.gif" width="240"> |
+| <img src="docs/greenhouse_sensor.gif" width="240"> | <img src="docs/rooftop_greenhouse.gif" width="240"> |
 
 The clips are short excerpts of footage of the prototype.
 
