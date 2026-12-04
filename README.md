@@ -4,6 +4,8 @@ An AI and mobile app system for smart farming. A camera watches the crop, a mode
 
 🏆 **3rd place** at the International Competition on Smart Innovation Technologies (IC-SIT'2023), organized by the IEEE Egypt AP-S / MTT-S Joint Chapter.
 
+<img src="docs/ieee_ic_sit_2023_ceremony.jpg" alt="IC-SIT 2023 award ceremony" width="100%">
+
 ## 🎥 Pitch video
 
 [▶️ Watch the pitch video](docs/pitch_video.mp4) (2 minutes). It explains the problem, the greenhouse, the sensors and the app.
@@ -54,10 +56,10 @@ Building the greenhouse: filling the soil, cutting and drilling the wooden frame
 
 ## 🏆 Competition
 
-| Award ceremony | Competition badges |
+| At the workstations | Competition badges |
 |:---:|:---:|
-| <img src="docs/ieee_ic_sit_2023_ceremony.jpg" width="300"> | <img src="docs/ieee_ic_sit_2023_badges.jpg" width="240"> |
-| 3rd place, IC-SIT'2023 | Badges with the greenhouse in the background |
+| <img src="docs/workstations.jpg" width="240"> | <img src="docs/ieee_ic_sit_2023_badges.jpg" width="240"> |
+| Working on the project data | Badges with the greenhouse in the background |
 
 ## 🗂️ Data
 
