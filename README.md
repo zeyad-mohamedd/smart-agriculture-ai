@@ -2,7 +2,7 @@
 
 An AI and mobile app system for smart farming. A camera watches the crop, a model detects plant diseases, and a mobile app tells the farmer what the disease is, how to treat it and how to prevent it. A second part reads soil sensors and tells the farmer how much water to use.
 
-🏆 **3rd place** at the International Competition on Smart Innovation Technologies (IC-SIT'2023), organized by the IEEE Egypt AP-S / MTT-S Joint Chapter.
+🏆 **3<sup>rd</sup> place** at the International Competition on Smart Innovation Technologies (IC-SIT'2023), organized by the IEEE Egypt AP-S / MTT-S Joint Chapter.
 
 <img src="docs/ieee_ic_sit_2023_ceremony.jpg" alt="IC-SIT 2023 award ceremony" width="100%">
 
